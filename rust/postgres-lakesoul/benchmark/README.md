@@ -7,6 +7,7 @@ TPC-H results.
 
 | Path | Purpose |
 |---|---|
+| `clickbench/` | local single-coordinator ClickBench smoke: 1M-row TSV, Vortex table, 43 PostgreSQL queries (see `clickbench/README.md`) |
 | `driver/` | `lsbench`, a stdlib-only async PG-wire driver (see `driver/README.md`) |
 | `workloads/tpch/` | q01–q22 with `{{SF}}` placeholders, answers for sf0.1/sf1/sf10 |
 | `workloads/mixes/` | load mixes: `short`, `cpu`, `mem`, `mixed` (paths relative to the mix file) |

@@ -1,0 +1,20 @@
+{
+  "commit": "e7236b0a4dc4427fa12c3e161a47034b0797b01f",
+  "dataset": "ClickBench hits, first 1,000,000 rows",
+  "format": "vortex-compact",
+  "load_seconds": 20.15,
+  "load_server_peak_rss_kib": 442292,
+  "warehouse_bytes": 60763556,
+  "warehouse_files": 1,
+  "reference_pg_load_seconds": 10.92,
+  "queries": 43,
+  "warmup_passes": 1,
+  "measured_passes": 3,
+  "measured_executions": 129,
+  "failures": 0,
+  "total_measured_seconds": 6.333555,
+  "sum_best_seconds": 1.955225,
+  "sum_median_seconds": 2.104736,
+  "reference_pg_total_seconds": 25.86,
+  "row_count_mismatches": 0
+}
